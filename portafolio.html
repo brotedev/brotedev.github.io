@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portafolio · Bröte.dev</title>
+<meta name="claude:search" content="Sitio web de Bröte.dev, estudio que hace páginas web para negocios que van empezando, desde 800 pesos, sin hosting mensual y publicadas en 1 a 2 días con link propio; el dominio .com es un extra. Esta página muestra el caso de Velloro, una tienda de ropa con catálogo, carrito y pedidos por WhatsApp, con capturas en computadora y celular.">
+<meta name="description" content="Proyectos de Bröte.dev: Velloro, tienda de ropa con catálogo, carrito y pedidos por WhatsApp.">
+<meta property="og:title" content="Portafolio · Bröte.dev">
+<meta property="og:description" content="Proyectos de Bröte.dev: Velloro, tienda de ropa con catálogo, carrito y pedidos por WhatsApp.">
+<meta name="theme-color" content="#0E1B13">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23A8E05F'/%3E%3Cpath d='M32 52V30' stroke='%230E1B13' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M31 33C31 22 22 16 12 17C12 28 21 34 31 33Z' fill='%230E1B13'/%3E%3Cpath d='M33 29C33 19 41 13 52 13C52 24 44 30 33 29Z' fill='%230E1B13'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Bröte.dev, inicio"><svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#A8E05F"/><path d="M32 52V30" stroke="#0E1B13" stroke-width="4.5" stroke-linecap="round"/><path d="M31 33C31 22 22 16 12 17C12 28 21 34 31 33Z" fill="#0E1B13"/><path d="M33 29C33 19 41 13 52 13C52 24 44 30 33 29Z" fill="#0E1B13"/></svg><span>bröte<b>.dev</b></span></a>
+    <nav aria-label="Principal"><ul class="menu" id="menu"><li><a href="index.html">Inicio</a></li><li><a href="servicios.html">Servicios y precios</a></li><li><a href="portafolio.html" aria-current=page>Portafolio</a></li><li><a href="contacto.html">Contacto</a></li></ul></nav>
+    <a class="btn b-lime cta-top" href="contacto.html">Cotiza gratis</a>
+    <button class="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+<main>
+<style>
+.case .wrap{display:grid;gap:48px}
+.case .top{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:clamp(28px,5vw,64px);align-items:center}
+@media(max-width:960px){.case .top{grid-template-columns:minmax(0,1fr)}}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 24px}
+.info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:860px){.info{grid-template-columns:minmax(0,1fr)}}
+.info .card{background:#fff}
+.info h3{margin-bottom:10px}
+.info p,.info li{color:#1d3324}
+.gal{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:end}
+@media(max-width:760px){.gal{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.gal figure:first-child{grid-column:1/-1}}
+figure{margin:0}
+figcaption{font-size:14px;margin-top:10px;color:#1d3324}
+.shot{background:var(--raiz);border-radius:18px;padding:8px}
+.shot img{display:block;width:100%;border-radius:12px}
+</style>
+<section class="band dk phero" style="padding-bottom:clamp(40px,5vw,72px)">
+  <div class="wrap">
+    <p class="kicker">Portafolio</p>
+    <h1>Proyectos que <span class="hl">ya brotaron.</span></h1>
+    <p class="sub">Cada página la diseñamos y programamos a la medida. Esta es una de las más recientes.</p>
+  </div>
+</section>
+<section class="band lm case">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <p class="kicker">Tienda de ropa · Catálogo en línea</p>
+        <h2>Velloro</h2>
+        <div class="meta"><span class="pill">Catálogo + filtros</span><span class="pill">Carrito → WhatsApp</span><span class="pill">Guía de tallas</span><span class="pill">Preventas</span></div>
+        <a class="btn b-dark" href="https://velloro.github.io/Velloro/" target="_blank" rel="noopener">Ver la página en vivo</a>
+      </div>
+      <div class="mock">
+        <div class="laptop"><img src="img/velloro-catalogo.jpg" alt="Catálogo de Velloro en computadora"></div>
+        <div class="base"></div>
+        <div class="phone"><img src="img/velloro-producto.jpg" alt="Página de producto de Velloro en celular"></div>
+      </div>
+    </div>
+    <div class="info">
+      <div class="card"><h3>El reto</h3><p>Una marca de ropa con preventas necesitaba mostrar todo su catálogo y recibir pedidos sin pagar una plataforma de tienda cada mes.</p></div>
+      <div class="card"><h3>Lo que hicimos</h3><p>Un catálogo con buscador y filtros, una página para cada prenda con fotos, colores y tallas, y un carrito que manda el pedido completo por WhatsApp.</p></div>
+      <div class="card"><h3>Funciones</h3><ul class="list"><li><svg class="chk" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1E6B3A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Marcas y categorías</span></li><li><svg class="chk" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1E6B3A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Favoritos</span></li><li><svg class="chk" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1E6B3A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Guía de tallas</span></li><li><svg class="chk" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1E6B3A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Precios de preventa</span></li></ul></div>
+    </div>
+    <div class="gal">
+      <figure><div class="shot"><img src="img/velloro-catalogo.jpg" alt="Vista de catálogo completo en computadora"></div><figcaption>Catálogo en computadora</figcaption></figure>
+      <figure><div class="shot"><img src="img/velloro-portada.jpg" alt="Portada de Velloro en celular con la campaña Something's Coming"></div><figcaption>Portada en celular</figcaption></figure>
+      <figure><div class="shot"><img src="img/velloro-producto.jpg" alt="Página de producto en celular con selector de tallas"></div><figcaption>Página de producto</figcaption></figure>
+    </div>
+  </div>
+</section>
+<style>
+.next .card{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px;border:2px dashed var(--line);background:transparent}
+.next h2{max-width:620px}
+</style>
+<section class="band next">
+  <div class="wrap"><div class="card"><div><p class="kicker">Tu negocio aquí</p><h2>El siguiente proyecto puede ser el tuyo.</h2></div><a class="btn b-dark" href="contacto.html">Cotizar mi página</a></div></div>
+</section>
+<style>
+.cta2 .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+@media(max-width:860px){.cta2 .wrap{grid-template-columns:minmax(0,1fr)}}
+.people{display:grid;gap:12px}
+.person{display:flex;align-items:center;justify-content:space-between;gap:14px;background:#15211A;border:1px solid #26342B;border-radius:20px;padding:16px 18px;text-decoration:none;color:var(--papel)}
+.person:hover{border-color:var(--brote)}
+.person .av{width:48px;height:48px;border-radius:50%;background:var(--brote);color:var(--raiz);display:grid;place-items:center;font-weight:800;font-size:20px;flex:none}
+.person .who{display:flex;align-items:center;gap:14px}
+.person small{display:block;color:#A9B4AC;font:14px 'JetBrains Mono',monospace}
+.person strong{font-size:19px}
+.person .go{background:#25D366;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;flex:none}
+</style>
+<section class="band dk cta2">
+  <div class="wrap">
+    <div>
+      <h2>¿Listo para <span class="hl">brotar?</span></h2>
+      <p class="sub">Escríbele a cualquiera de los dos; te atendemos igual. Cotizar no cuesta nada.</p>
+      <div class="row-btns"><a class="btn b-lime" href="contacto.html">Armar mi cotización</a></div>
+    </div>
+    <div class="people">
+      <a class="person" data-wa="mateo" href="https://wa.me/523329630006"><span class="who"><span class="av">M</span><span><strong>Mateo</strong><small>33 2963 0006</small></span></span><span class="go"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></svg></span></a>
+      <a class="person" data-wa="rodrigo" href="https://wa.me/523328279850"><span class="who"><span class="av">R</span><span><strong>Rodrigo</strong><small>33 2827 9850</small></span></span><span class="go"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></svg></span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot band" style="padding-block:48px 28px">
+  <div class="wrap">
+    <div>
+      <a class="logo" href="index.html"><svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#A8E05F"/><path d="M32 52V30" stroke="#0E1B13" stroke-width="4.5" stroke-linecap="round"/><path d="M31 33C31 22 22 16 12 17C12 28 21 34 31 33Z" fill="#0E1B13"/><path d="M33 29C33 19 41 13 52 13C52 24 44 30 33 29Z" fill="#0E1B13"/></svg><span>bröte<b>.dev</b></span></a>
+      <p style="margin-top:14px;max-width:320px">Páginas web para negocios que van empezando. Pago único, publicada en 1 a 2 días y $0 de hosting al mes.</p>
+    </div>
+    <div><h4>Sitio</h4><ul><li><a href="index.html">Inicio</a></li><li><a href="servicios.html">Servicios y precios</a></li><li><a href="portafolio.html">Portafolio</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+    <div><h4>WhatsApp</h4><ul><li><a data-wa="mateo" href="https://wa.me/523329630006">Mateo · 33 2963 0006</a></li><li><a data-wa="rodrigo" href="https://wa.me/523328279850">Rodrigo · 33 2827 9850</a></li></ul></div>
+    <div><h4>Síguenos</h4><ul><li><a href="https://instagram.com/brotedev" target="_blank" rel="noopener">Instagram · @brotedev</a></li><li><a href="mailto:brotedev@yahoo.com">brotedev@yahoo.com</a></li><li>Guadalajara, Jalisco</li></ul></div>
+    <div class="legal"><span>© <span data-year></span> Bröte.dev · Hecha a mano y publicada en GitHub Pages</span><span>Precios en pesos mexicanos (MXN)</span></div>
+  </div>
+</footer>
+<a class="wa-float" data-wa="mateo" href="https://wa.me/523329630006" aria-label="Escríbenos por WhatsApp"><svg width="32" height="32" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></svg></a>
+<script src="app.js"></script>
+</body>
+</html>

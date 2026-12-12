@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bröte.dev · Páginas web para negocios</title>
+<meta name="claude:search" content="Sitio web de Bröte.dev, estudio que hace páginas web para negocios que van empezando, desde 800 pesos, sin hosting mensual y publicadas en 1 a 2 días con link propio; el dominio .com es un extra. La página de inicio deja escribir el nombre de tu negocio y ver una vista previa de tu página, compara contra rentar una plataforma y muestra un proyecto de portafolio. Diseño oscuro con verde lima, estilo agencia web.">
+<meta name="description" content="Páginas web para negocios que van empezando. Desde $800 MXN, publicadas en 1 a 2 días y $0 de hosting al mes. Guadalajara, Jalisco.">
+<meta property="og:title" content="Bröte.dev · Páginas web para negocios">
+<meta property="og:description" content="Páginas web para negocios que van empezando. Desde $800 MXN, publicadas en 1 a 2 días y $0 de hosting al mes. Guadalajara, Jalisco.">
+<meta name="theme-color" content="#0E1B13">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23A8E05F'/%3E%3Cpath d='M32 52V30' stroke='%230E1B13' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M31 33C31 22 22 16 12 17C12 28 21 34 31 33Z' fill='%230E1B13'/%3E%3Cpath d='M33 29C33 19 41 13 52 13C52 24 44 30 33 29Z' fill='%230E1B13'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Bröte.dev, inicio"><svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#A8E05F"/><path d="M32 52V30" stroke="#0E1B13" stroke-width="4.5" stroke-linecap="round"/><path d="M31 33C31 22 22 16 12 17C12 28 21 34 31 33Z" fill="#0E1B13"/><path d="M33 29C33 19 41 13 52 13C52 24 44 30 33 29Z" fill="#0E1B13"/></svg><span>bröte<b>.dev</b></span></a>
+    <nav aria-label="Principal"><ul class="menu" id="menu"><li><a href="index.html" aria-current=page>Inicio</a></li><li><a href="servicios.html">Servicios y precios</a></li><li><a href="portafolio.html">Portafolio</a></li><li><a href="contacto.html">Contacto</a></li></ul></nav>
+    <a class="btn b-lime cta-top" href="contacto.html">Cotiza gratis</a>
+    <button class="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+<main>
+<style>
+.hero{position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(32px,5vw,72px);align-items:center;position:relative}
+@media(max-width:960px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero h1 span{color:var(--brote)}
+.facts{display:flex;flex-wrap:wrap;gap:12px 30px;margin-top:34px;font-size:15px;color:#C9D1CB}
+.facts b{display:block;font-size:30px;color:var(--papel);letter-spacing:-.03em;line-height:1.1}
+.sprout-bg{position:absolute;right:-8vw;bottom:-10vw;width:min(60vw,820px);opacity:.07;pointer-events:none}
+.demo{background:#15211A;border:1px solid #26342B;border-radius:24px;padding:18px;box-shadow:0 40px 80px rgba(0,0,0,.35)}
+.demo label{display:block;font-size:14px;color:#A9B4AC;margin-bottom:6px}
+.demo input{width:100%;font:600 18px 'Bricolage Grotesque',sans-serif;padding:12px 16px;border-radius:14px;border:2px solid #2E3E33;background:#0E1B13;color:var(--papel);min-height:50px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 16px}
+.chips button{font:500 15px 'Bricolage Grotesque',sans-serif;min-height:40px;padding:0 14px;border-radius:999px;border:1.5px solid #2E3E33;background:transparent;color:#C9D1CB;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--brote);border-color:var(--brote);color:var(--raiz)}
+.browser{background:#fff;border-radius:16px;overflow:hidden;color:#111}
+.bar{display:flex;align-items:center;gap:10px;padding:10px 14px;background:#ECEAE4}
+.dots{display:flex;gap:6px}.dots i{width:11px;height:11px;border-radius:50%;background:#D0CCC2}
+.url{flex:1;background:#fff;border-radius:999px;padding:6px 14px;font:13px 'JetBrains Mono',monospace;color:#333;display:flex;gap:8px;align-items:center;overflow:hidden;white-space:nowrap}
+.site{--c:#9A3412;--s:#FFF4EC;position:relative}
+.s-nav{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 20px;font-size:13px;border-bottom:1px solid #eee}
+.s-nav strong{font-size:16px;letter-spacing:-.02em;color:var(--c)}
+.s-nav span{display:flex;gap:14px;color:#666}
+@media(max-width:480px){.s-nav span{display:none}}
+.s-hero{background:var(--s);padding:26px 22px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px;align-items:center}
+.s-hero h3{font-size:clamp(20px,2.6vw,32px);color:#111}
+.s-hero p{font-size:14px;color:#444;margin-top:8px}
+.s-btn{display:inline-block;margin-top:14px;background:var(--c);color:#fff;font-size:13px;font-weight:600;padding:9px 16px;border-radius:999px}
+.s-art{aspect-ratio:1;border-radius:18px;background:var(--c);position:relative;overflow:hidden}
+.s-art svg{position:absolute;inset:0;width:100%;height:100%}
+.s-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:16px 22px 22px}
+.s-cards div{border-radius:12px;background:#F6F5F2;padding:12px;font-size:12px;color:#444}
+.s-cards b{display:block;font-size:13px;color:#111;margin-bottom:2px}
+.s-wa{position:absolute;right:14px;bottom:14px;width:40px;height:40px;border-radius:50%;background:#25D366;display:grid;place-items:center}
+.note{font-size:13px;color:#8F9A92;margin-top:10px}
+.dombox{display:flex!important;align-items:center;gap:10px;margin:12px 0 0!important;font-size:14px;color:#C9D1CB!important;min-height:44px;cursor:pointer}
+.dombox input{width:20px!important;height:20px;min-height:0!important;accent-color:#A8E05F}
+</style>
+<section class="hero band dk">
+  <svg class="sprout-bg" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 64V30" stroke="#A8E05F" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M31 33C31 22 22 16 12 17C12 28 21 34 31 33Z" fill="#A8E05F"/><path d="M33 29C33 19 41 13 52 13C52 24 44 30 33 29Z" fill="#A8E05F"/></svg>
+  <div class="wrap">
+    <div>
+      <p class="kicker">Estudio web · Guadalajara, Jalisco</p>
+      <h1>Tu negocio en internet <span>en 1 a 2 días.</span></h1>
+      <p class="sub">Diseñamos, programamos y publicamos la página de tu negocio por un pago único. Te la entregamos en línea con su propio link, sin mensualidades de hosting, y el código es tuyo.</p>
+      <div class="row-btns"><a class="btn b-lime" href="contacto.html">Quiero mi página</a><a class="btn b-ghost" href="servicios.html">Ver precios</a></div>
+      <div class="facts"><div><b>$800</b>desde, pago único</div><div><b>1–2 días</b>y ya está publicada</div><div><b>$0</b>de hosting al mes</div></div>
+    </div>
+    <div class="demo" aria-label="Vista previa de tu página">
+      <label for="biz">Escribe el nombre de tu negocio y mira tu página</label>
+      <input id="biz" value="Café La Esquina" maxlength="32" autocomplete="off">
+      <div class="chips" role="group" aria-label="Giro del negocio" id="giros"></div>
+      <div class="browser">
+        <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="url"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#1E6B3A" stroke-width="2.5" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span id="dom">cafelaesquina.github.io</span></span></div>
+        <div class="site" id="site">
+          <div class="s-nav"><strong id="sName">Café La Esquina</strong><span id="sMenu"></span></div>
+          <div class="s-hero"><div><h3 id="sTitle">El café de tu colonia, hecho con calma.</h3><p id="sSub"></p><span class="s-btn" id="sCta">Ver el menú</span></div><div class="s-art" id="sArt"></div></div>
+          <div class="s-cards" id="sCards"></div>
+          <span class="s-wa" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></svg></span>
+        </div>
+      </div>
+      <label class="dombox"><input type="checkbox" id="domX"> Ver con dominio propio (.com, extra)</label>
+      <p class="note">Vista previa de ejemplo. Tu página real se diseña a la medida de tu negocio.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.marq{overflow:hidden;padding-block:18px;white-space:nowrap}
+.marq div{display:inline-flex;gap:40px;animation:mq 28s linear infinite;font-size:clamp(20px,2.4vw,28px);font-weight:800;letter-spacing:-.02em}
+.marq span{display:inline-flex;align-items:center;gap:40px}
+.marq span::after{content:"";width:12px;height:12px;border-radius:50%;background:var(--raiz)}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="marq lm" aria-label="Hacemos páginas para cafeterías, estéticas, talleres, tiendas, consultorios, restaurantes, marcas de ropa y profesionistas">
+  <div aria-hidden="true"><span>Cafeterías</span><span>Estéticas</span><span>Talleres</span><span>Tiendas</span><span>Consultorios</span><span>Restaurantes</span><span>Marcas de ropa</span><span>Profesionistas</span><span>Cafeterías</span><span>Estéticas</span><span>Talleres</span><span>Tiendas</span><span>Consultorios</span><span>Restaurantes</span><span>Marcas de ropa</span><span>Profesionistas</span></div>
+</div>
+
+<style>
+.why .big{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:820px){.why .big{grid-template-columns:minmax(0,1fr)}}
+.why .big .card b{display:block;font-size:clamp(48px,6vw,72px);letter-spacing:-.05em;line-height:1;color:var(--leaf)}
+.why .big .card h3{margin:10px 0 6px}
+.why .big .card p{color:var(--muted)}
+.vs{margin-top:20px;background:var(--card);border-radius:24px;overflow:hidden}
+.vs .r{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1fr);gap:12px;padding:16px clamp(18px,2.6vw,32px);border-top:1px solid var(--line);align-items:center}
+.vs .r:first-child{border-top:0;font:600 14px 'JetBrains Mono',monospace;color:var(--muted)}
+.vs .r span:nth-child(2){font-weight:600;color:var(--leaf)}
+.vs .r span:nth-child(3){color:var(--muted)}
+@media(max-width:560px){.vs .r{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.vs .r span:first-child{grid-column:1/-1;font-weight:600}}
+</style>
+<section class="band why">
+  <div class="wrap">
+    <div class="head"><h2>Una página que es tuya,<br>no una renta.</h2><p class="sub">Muchas plataformas te cobran cada mes para que tu sitio siga en línea. Con nosotros pagas una vez y listo.</p></div>
+    <div class="big">
+      <div class="card"><b>1–2</b><h3>días para publicarla</h3><p>En cuanto nos mandas tu información, en uno o dos días tu página ya está en internet.</p></div>
+      <div class="card"><b>$0</b><h3>de hosting al mes</h3><p>La publicamos en GitHub Pages. No pagas mensualidades para que siga en línea.</p></div>
+      <div class="card"><b>100%</b><h3>tuya</h3><p>Te entregamos el código de tu página. Si un día te cambias, te la llevas completa.</p></div>
+    </div>
+    <div class="vs" role="table" aria-label="Bröte contra rentar una plataforma">
+      <div class="r" role="row"><span role="columnheader"></span><span role="columnheader">Con Bröte</span><span role="columnheader">Rentando una plataforma</span></div>
+      <div class="r" role="row"><span role="cell">Cómo pagas</span><span role="cell">Un solo pago</span><span role="cell">Mensualidad</span></div>
+      <div class="r" role="row"><span role="cell">Si dejas de pagar</span><span role="cell">Tu página sigue en línea</span><span role="cell">Se da de baja</span></div>
+      <div class="r" role="row"><span role="cell">El código</span><span role="cell">Te lo entregamos</span><span role="cell">Se queda en la plataforma</span></div>
+      <div class="r" role="row"><span role="cell">Quién la hace</span><span role="cell">Nosotros, a tu medida</span><span role="cell">Tú, con una plantilla</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.feat .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:clamp(28px,5vw,64px);align-items:center}
+@media(max-width:960px){.feat .wrap{grid-template-columns:minmax(0,1fr)}}
+.feat .pills{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 26px}
+</style>
+<section class="band lm feat">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Proyecto destacado</p>
+      <h2>Velloro: una tienda de ropa que ya brotó.</h2>
+      <p class="sub">Catálogo con buscador y filtros, página para cada prenda, carrito y pedidos que se confirman directo por WhatsApp.</p>
+      <div class="pills"><span class="pill">Catálogo + filtros</span><span class="pill">Carrito → WhatsApp</span><span class="pill">Guía de tallas</span></div>
+      <a class="btn b-dark" href="portafolio.html">Ver el proyecto</a>
+    </div>
+    <div class="mock">
+      <div class="laptop"><img src="img/velloro-catalogo.jpg" alt="Catálogo de Velloro en computadora"></div>
+      <div class="base"></div>
+      <div class="phone"><img src="img/velloro-producto.jpg" alt="Página de producto de Velloro en celular"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.prev .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:760px){.prev .grid{grid-template-columns:minmax(0,1fr)}}
+.prev .card{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+.prev .nm{font:600 16px 'JetBrains Mono',monospace;color:var(--brote)}
+.prev .pr{font-size:clamp(48px,6vw,68px);font-weight:800;letter-spacing:-.05em;line-height:1}
+.prev .pr small{font-size:17px;font-weight:400;letter-spacing:0;margin-left:6px}
+.prev .card p{color:#C9D1CB;margin-top:6px}
+</style>
+<section class="band dk prev">
+  <div class="wrap">
+    <div class="head"><h2>Precios claros desde el inicio.</h2><a class="btn b-ghost" href="servicios.html">Ver qué incluye cada uno</a></div>
+    <div class="grid">
+      <div class="card"><div><span class="nm">Semilla</span><p>Una página completa para arrancar.</p></div><span class="pr">$800<small>MXN</small></span></div>
+      <div class="card"><div><span class="nm">Bröte</span><p>Hasta 3 páginas y SEO para Google.</p></div><span class="pr">$1,000<small>MXN</small></span></div>
+    </div>
+  </div>
+</section>
+<style>
+.cta2 .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+@media(max-width:860px){.cta2 .wrap{grid-template-columns:minmax(0,1fr)}}
+.people{display:grid;gap:12px}
+.person{display:flex;align-items:center;justify-content:space-between;gap:14px;background:#15211A;border:1px solid #26342B;border-radius:20px;padding:16px 18px;text-decoration:none;color:var(--papel)}
+.person:hover{border-color:var(--brote)}
+.person .av{width:48px;height:48px;border-radius:50%;background:var(--brote);color:var(--raiz);display:grid;place-items:center;font-weight:800;font-size:20px;flex:none}
+.person .who{display:flex;align-items:center;gap:14px}
+.person small{display:block;color:#A9B4AC;font:14px 'JetBrains Mono',monospace}
+.person strong{font-size:19px}
+.person .go{background:#25D366;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;flex:none}
+</style>
+<section class="band dk cta2">
+  <div class="wrap">
+    <div>
+      <h2>¿Listo para <span class="hl">brotar?</span></h2>
+      <p class="sub">Escríbele a cualquiera de los dos; te atendemos igual. Cotizar no cuesta nada.</p>
+      <div class="row-btns"><a class="btn b-lime" href="contacto.html">Armar mi cotización</a></div>
+    </div>
+    <div class="people">
+      <a class="person" data-wa="mateo" href="https://wa.me/523329630006"><span class="who"><span class="av">M</span><span><strong>Mateo</strong><small>33 2963 0006</small></span></span><span class="go"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></svg></span></a>
+      <a class="person" data-wa="rodrigo" href="https://wa.me/523328279850"><span class="who"><span class="av">R</span><span><strong>Rodrigo</strong><small>33 2827 9850</small></span></span><span class="go"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></svg></span></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot band" style="padding-block:48px 28px">
+  <div class="wrap">
+    <div>
+      <a class="logo" href="index.html"><svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#A8E05F"/><path d="M32 52V30" stroke="#0E1B13" stroke-width="4.5" stroke-linecap="round"/><path d="M31 33C31 22 22 16 12 17C12 28 21 34 31 33Z" fill="#0E1B13"/><path d="M33 29C33 19 41 13 52 13C52 24 44 30 33 29Z" fill="#0E1B13"/></svg><span>bröte<b>.dev</b></span></a>
+      <p style="margin-top:14px;max-width:320px">Páginas web para negocios que van empezando. Pago único, publicada en 1 a 2 días y $0 de hosting al mes.</p>
+    </div>
+    <div><h4>Sitio</h4><ul><li><a href="index.html">Inicio</a></li><li><a href="servicios.html">Servicios y precios</a></li><li><a href="portafolio.html">Portafolio</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+    <div><h4>WhatsApp</h4><ul><li><a data-wa="mateo" href="https://wa.me/523329630006">Mateo · 33 2963 0006</a></li><li><a data-wa="rodrigo" href="https://wa.me/523328279850">Rodrigo · 33 2827 9850</a></li></ul></div>
+    <div><h4>Síguenos</h4><ul><li><a href="https://instagram.com/brotedev" target="_blank" rel="noopener">Instagram · @brotedev</a></li><li><a href="mailto:brotedev@yahoo.com">brotedev@yahoo.com</a></li><li>Guadalajara, Jalisco</li></ul></div>
+    <div class="legal"><span>© <span data-year></span> Bröte.dev · Hecha a mano y publicada en GitHub Pages</span><span>Precios en pesos mexicanos (MXN)</span></div>
+  </div>
+</footer>
+<a class="wa-float" data-wa="mateo" href="https://wa.me/523329630006" aria-label="Escríbenos por WhatsApp"><svg width="32" height="32" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></svg></a>
+<script src="app.js"></script>
+</body>
+</html>
