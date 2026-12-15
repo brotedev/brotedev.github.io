@@ -83,7 +83,17 @@ if ($('#quote')) {
     const n = $('#qName').value.trim(), b = $('#qBiz').value.trim(), g = $('#qGiro').value, m = $('#qMsg').value.trim();
     return `Hola, Bröte 🌱\nSoy ${n || '(tu nombre)'}.\nMi negocio: ${b || '(nombre del negocio)'}${g ? ' (' + g + ')' : ''}\nMe interesa: ${plan === 'Aún no sé' ? 'que me recomienden un paquete' : 'el paquete ' + plan}` + ($('#qDom').checked ? '\nMe interesa el dominio propio (.com).' : '') + (m ? `\nDetalles: ${m}` : '');
   };
-  const prev = () => { $('#qPrev').textContent = msg(); $('#qSend').textContent = `Enviar a ${who === 'mateo' ? 'Mateo' : 'Rodrigo'} por WhatsApp`; };
+  const tips = ['Escribe tu nombre para plantar la semilla.', '¡Ya germinó! Ahora el nombre de tu negocio.', 'Va creciendo. Elige tu giro.', '¡Tu página está lista para brotar! Mándala por WhatsApp.', '¡Brotó! Abriendo WhatsApp…'];
+  const grow = () => {
+    const g = $('#garden'); if (!g) return;
+    if (g.dataset.stage === '4') return;
+    const st = [$('#qName').value.trim(), $('#qBiz').value.trim(), $('#qGiro').value].filter(Boolean).length;
+    g.dataset.stage = st;
+    $('#gPct').textContent = Math.round(st / 3 * 100) + '%';
+    $('#gTxt').textContent = tips[st];
+    $('#gBar').style.width = (st / 3 * 100) + '%';
+  };
+  const prev = () => { $('#qPrev').textContent = msg(); $('#qSend').textContent = `Enviar a ${who === 'mateo' ? 'Mateo' : 'Rodrigo'} por WhatsApp`; grow(); };
   $('#qPlan').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; plan = b.dataset.p; pick(); prev(); });
   $('#qWho').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; who = b.dataset.w; pick(); prev(); });
   ['#qName','#qBiz','#qGiro','#qMsg','#qDom'].forEach(s => $(s).addEventListener('input', prev));
@@ -91,8 +101,11 @@ if ($('#quote')) {
     e.preventDefault();
     if (!$('#qName').value.trim() || !$('#qBiz').value.trim()) { $('#qStatus').textContent = 'Pon tu nombre y el de tu negocio para armar el mensaje.'; return; }
     const url = waLink(who, msg());
+    const g = $('#garden');
+    if (g) { g.dataset.stage = '4'; g.classList.remove('bloom'); void g.offsetWidth; g.classList.add('bloom'); $('#gPct').textContent = '100%'; $('#gBar').style.width = '100%'; $('#gTxt').textContent = tips[4]; }
     $('#qStatus').innerHTML = `Abriendo WhatsApp… Si no se abre, <a href="${esc(url)}" target="_blank" rel="noopener">toca aquí</a>.`;
-    location.href = url;
+    const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    setTimeout(() => { location.href = url; }, calm ? 0 : 900);
   });
   pick(); prev();
 }
